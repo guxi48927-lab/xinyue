@@ -1,8 +1,0 @@
-{
-  "versionCode": 13,
-  "versionName": "2.2",
-  "apkUrl": "https://github.com/guxi48927-lab/xinyue/raw/refs/heads/main/ShRunner_v2.2.apk",
-  "size": 238449,
-  "md5": "ebf11d99d8ec5b8306cb2eb98d5406e7",
-  "changelog": "1. 首页新增「检查更新」按钮，可手动检测版本\n2. 手动检测会明确提示：已是最新版本 / 网络不通 / 有新版本\n3. 启动时仍会自动静默检测一次\n4. 版本号改为运行时读取，后续升级不再需要手改进包\n5. 下载支持五通道代理 + jsDelivr + 直连，带 MD5 校验\n6. 安装器改为内置 FileProvider，无需额外授权"
-}
