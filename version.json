@@ -1,8 +1,0 @@
-{
-  "versionCode": 12,
-  "versionName": "2.2",
-  "apkUrl": "https://github.com/guxi48927-lab/xinyue/raw/refs/heads/main/ShRunner_v2.2.apk",
-  "size": 230257,
-  "md5": "944242b45ed8399c6d50acbdf7dd1999",
-  "changelog": "1. 新增更新检测\n2. 下载通道增加 raw.gitmirror.com\n3. 修复部分代理返回网页导致校验失败"
-}
