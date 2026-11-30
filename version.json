@@ -1,0 +1,8 @@
+{
+  "versionCode": 14,
+  "versionName": "2.3",
+  "apkUrl": "https://github.com/guxi48927-lab/xinyue/raw/refs/heads/main/ShRunner_v2.3.apk",
+  "size": 238449,
+  "md5": "b8fbceb0a5a677f7afbcc19a7ee734c2",
+  "changelog": "1. 首页新增「自动检查」开关卡片，可随时开启/关闭\n2. 将开启逻辑优化"
+}
