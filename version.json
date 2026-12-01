@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "2.3",
-  "apkUrl": "https://github.com/guxi48927-lab/xinyue/raw/refs/heads/main/ShRunner_v2.3.apk",
-  "size": 238449,
-  "md5": "b8fbceb0a5a677f7afbcc19a7ee734c2",
-  "changelog": "1. 首页新增「自动检查」开关卡片，可随时开启/关闭\n2. 将开启逻辑优化"
+  "versionCode": 15,
+  "versionName": "2.4",
+  "apkUrl": "https://github.com/guxi48927-lab/xinyue/raw/refs/heads/main/ShRunner_v2.4.apk",
+  "size": 648204,
+  "md5": "4fc9393e4c232443646a74442bd1375a",
+  "changelog": "1. 新增启动界面\n2. 增加频道主缆 优化防风逻辑\n3. 更换了新的 UI 让整体界面更整洁"
 }
