@@ -1,9 +1,0 @@
-{
-  "versionCode": 24,
-  "versionName": "3.0",
-  "apkUrl": "https://github.com/guxi48927-lab/xinyue/raw/refs/heads/main/ShRunner_v3.0.apk",
-  "size": 857339,
-  "md5": "2e7bd1ba4ac2400c94a0e00405c56aa3",
-  "forceUpdate": "OFF",
-  "changelog": "1. 新增「作者」页：顶部竹子防闪大标题 + 公告说明 + 作者团队列表\n2. 作者页收录三位作者头像与简介：大肥鱼 / 竹子 / 顾鸡OvO\n3. 作者页底部可一键加入官方频道与Q群（985704808）\n4. 保留强制更新机制与 root 备用下载（/sdcard/ZHUZI）\n5. 底部导航由三栏扩为四栏：主页 / 下载 / 执行 / 作者\n此次更新为强制更新 请用户立即更新"
-}
