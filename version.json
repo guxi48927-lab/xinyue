@@ -3,7 +3,7 @@
   "versionName": "2.9",
   "apkUrl": "https://github.com/guxi48927-lab/xinyue/raw/refs/heads/main/ShRunner_v2.9.apk",
   "size": 652300,
-  "md5": "cf39bc7fd7e421d627ef7fad1cba7388",
+  "md5": "072aecefe6cbb2e36719058aece9a586",
   "forceUpdate": "OFF",
   "changelog": "1. 新增强制更新机制：version.json 中 forceUpdate 为 OFF 时强制更新，为 NO 时不强制\n2. 强制更新时不更新将直接退出应用，无法跳过\n3. 新增 root 权限下载：下载失败时可将 APK 写入 /sdcard/ZHUZI 目录作为备用安装包\n4. 修复授予「安装未知应用」权限后必须重新下载的问题，返回应用会自动继续安装\n5. 优化更新失败提示，直接显示手动下载地址与 ZHUZI 目录位置"
 }
