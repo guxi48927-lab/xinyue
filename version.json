@@ -1,8 +1,9 @@
 {
-  "versionCode": 22,
-  "versionName": "2.8",
-  "apkUrl": "https://github.com/guxi48927-lab/xinyue/raw/refs/heads/main/ShRunner_v2.8.apk",
-  "size": 648204,
-  "md5": "9f866bb5b02e21d4fa5b4cbfd396d6bd",
-  "changelog": "1. 移除内置背景音乐，APK 体积从 29.1 MB 降到 0.62 MB，解决仓库 25 MB 单文件上传限制\n2. 删除音频资源 res/raw/yiban.m4a（29,850,801 B）及空目录 res/raw\n3. 移除设置页「自动播放音乐」开关卡片，同时清理全部音乐相关代码：startMusic / pauseMusic / setMusic / musicEnabled / musicSubText / MediaPlayer 成员与 onPause、onDestroy 生命周期回调\n4. 其余功能完全不变：脚本下载与执行、悬浮窗、摇一摇、自动检查更新、液态玻璃界面全部保持原样\n5. 版本号 2.7 → 2.8（versionCode 21 → 22）"
+  "versionCode": 23,
+  "versionName": "2.9",
+  "apkUrl": "https://github.com/guxi48927-lab/xinyue/raw/refs/heads/main/ShRunner_v2.9.apk",
+  "size": 652300,
+  "md5": "cf39bc7fd7e421d627ef7fad1cba7388",
+  "forceUpdate": "OFF",
+  "changelog": "1. 新增强制更新机制：version.json 中 forceUpdate 为 OFF 时强制更新，为 NO 时不强制\n2. 强制更新时不更新将直接退出应用，无法跳过\n3. 新增 root 权限下载：下载失败时可将 APK 写入 /sdcard/ZHUZI 目录作为备用安装包\n4. 修复授予「安装未知应用」权限后必须重新下载的问题，返回应用会自动继续安装\n5. 优化更新失败提示，直接显示手动下载地址与 ZHUZI 目录位置"
 }
