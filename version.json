@@ -1,9 +1,9 @@
 {
-  "versionCode": 23,
-  "versionName": "2.9",
-  "apkUrl": "https://github.com/guxi48927-lab/xinyue/raw/refs/heads/main/ShRunner_v2.9.apk",
-  "size": 652300,
-  "md5": "072aecefe6cbb2e36719058aece9a586",
+  "versionCode": 24,
+  "versionName": "3.0",
+  "apkUrl": "https://github.com/guxi48927-lab/xinyue/raw/refs/heads/main/ShRunner_v3.0.apk",
+  "size": 857339,
+  "md5": "2e7bd1ba4ac2400c94a0e00405c56aa3",
   "forceUpdate": "OFF",
-  "changelog": "1. 新增强制更新机制：version.json 中 forceUpdate 为 OFF 时强制更新，为 NO 时不强制\n2. 强制更新时不更新将直接退出应用，无法跳过\n3. 新增 root 权限下载：下载失败时可将 APK 写入 /sdcard/ZHUZI 目录作为备用安装包\n4. 修复授予「安装未知应用」权限后必须重新下载的问题，返回应用会自动继续安装\n5. 优化更新失败提示，直接显示手动下载地址与 ZHUZI 目录位置"
+  "changelog": "1. 新增「作者」页：顶部竹子防闪大标题 + 公告说明 + 作者团队列表\n2. 作者页收录三位作者头像与简介：大肥鱼 / 竹子 / 顾鸡OvO\n3. 作者页底部可一键加入官方频道与Q群（985704808）\n4. 保留强制更新机制与 root 备用下载（/sdcard/ZHUZI）\n5. 底部导航由三栏扩为四栏：主页 / 下载 / 执行 / 作者"
 }
