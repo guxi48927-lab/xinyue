@@ -3,6 +3,6 @@
   "versionName": "2.8",
   "apkUrl": "https://github.com/guxi48927-lab/xinyue/raw/refs/heads/main/ShRunner_v2.8.apk",
   "size": 648204,
-  "md5": "7e09a86eb9d4ab7fd763d20585d1449b",
+  "md5": "9f866bb5b02e21d4fa5b4cbfd396d6bd",
   "changelog": "1. 移除内置背景音乐，APK 体积从 29.1 MB 降到 0.62 MB，解决仓库 25 MB 单文件上传限制\n2. 删除音频资源 res/raw/yiban.m4a（29,850,801 B）及空目录 res/raw\n3. 移除设置页「自动播放音乐」开关卡片，同时清理全部音乐相关代码：startMusic / pauseMusic / setMusic / musicEnabled / musicSubText / MediaPlayer 成员与 onPause、onDestroy 生命周期回调\n4. 其余功能完全不变：脚本下载与执行、悬浮窗、摇一摇、自动检查更新、液态玻璃界面全部保持原样\n5. 版本号 2.7 → 2.8（versionCode 21 → 22）"
 }
