@@ -1,9 +1,0 @@
-{
-  "versionCode": 29,
-  "versionName": "3.4",
-  "apkUrl": "https://raw.githubusercontent.com/guxi48927-lab/xinyue/main/ShRunner_v3.4.apk",
-  "size": 2217918,
-  "md5": "3113816753ce72f9de240e3600c1be80",
-  "forceUpdate": "OFF",
-  "changelog": "1. 修复管理版云端名单拉取：读取不再附带失效凭证，注册用户可正常显示\n2. 用户版移除管理员入口，界面更清爽\n3. 新增设备绑定校验：账号与首次登录设备绑定"
-}
