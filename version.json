@@ -1,9 +1,9 @@
 {
-  "versionCode": 29,
-  "versionName": "3.4",
-  "apkUrl": "https://raw.githubusercontent.com/guxi48927-lab/xinyue/main/ShRunner_v3.4.apk",
-  "size": 2217918,
-  "md5": "3113816753ce72f9de240e3600c1be80",
+  "versionCode": 31,
+  "versionName": "3.6",
+  "apkUrl": "https://raw.githubusercontent.com/guxi48927-lab/xinyue/main/ShRunner_v3.6.apk",
+  "size": 873723,
+  "md5": "94aff4698657b7dc51b1dd88934d1f41",
   "forceUpdate": "OFF",
-  "changelog": "1. 修复管理版云端名单拉取：读取不再附带失效凭证，注册用户可正常显示\n2. 用户版移除管理员入口，界面更清爽\n3. 新增设备绑定校验：账号与首次登录设备绑定"
+  "changelog": "1. 强制暂停支持自定义原因：switch.txt 首行仍是开关词，其后全部内容作为暂停原因显示在锁定页；老格式单行 ON 完全兼容\n2. 新增 VPN / 代理检测：启动检测阶段识别 VPN、代理、网络加速器，检测到即拦截并提示关闭后重新检测\n3. 新增登录闸门：未注册 / 登录账号时，执行脚本与下载脚本入口直接拦截并跳转到「我的」页\n4. 执行脚本、下载脚本入口同样加入 VPN 检测，关闭 VPN 后才可继续\n5. 下载更新包、远程关停服务器、强制更新三条链路继续走 api.github.com 二进制通道，国内无需镜像也能拉包和读开关\n6. 注册账号链路保持不变：失败自动入队、二进制批量提交、data+main 双分支合并；用户 ID 撞号修复保持有效"
 }
