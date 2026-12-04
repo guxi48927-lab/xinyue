@@ -3,10 +3,10 @@
   "versionName": "3.4",
   "apkUrl": "https://github.com/guxi48927-lab/xinyue/raw/refs/heads/main/ShRunner_v3.4.apk",
   "size": 869627,
-  "md5": "ed8def8543dddc5c08a57108218155cd",
+  "md5": "9e47f6472846bf813f7c60fb990ec120",
   "forceUpdate": "OFF",
   "changelog": "1. 用户版移除管理员入口，界面更清爽\n2. 新增设备绑定校验：账号与首次登录设备绑定，换设备无法登录同一账号\n3. 账号页登录流程优化，新增云端绑定核对与明确提示\n4. 修复版本号与实际安装包不一致的问题\n5. 优化注册与登录的错误提示文案",
   "adminApkUrl": "https://github.com/guxi48927-lab/xinyue/raw/refs/heads/main/ShRunner_Admin_v3.4.apk",
   "adminSize": 828667,
-  "adminMd5": "e6c9cd9656cd866ac808ad8ac17ee31b"
+  "adminMd5": "5daade13f96c39d328da2aa3448f23db"
 }
