@@ -1,9 +1,9 @@
 {
-  "versionCode": 31,
-  "versionName": "3.6",
-  "apkUrl": "https://raw.githubusercontent.com/guxi48927-lab/xinyue/main/ShRunner_v3.6.apk",
-  "size": 873723,
-  "md5": "94aff4698657b7dc51b1dd88934d1f41",
+  "versionCode": 33,
+  "versionName": "3.8",
+  "apkUrl": "https://raw.githubusercontent.com/guxi48927-lab/xinyue/main/ShRunner_v3.8.apk",
+  "size": 877819,
+  "md5": "a3c2fe2b016687f7f07d38ee2ca782ac",
   "forceUpdate": "OFF",
-  "changelog": "1. 强制暂停支持自定义原因：switch.txt 首行仍是开关词，其后全部内容作为暂停原因显示在锁定页；老格式单行 ON 完全兼容\n2. 新增 VPN / 代理检测：启动检测阶段识别 VPN、代理、网络加速器，检测到即拦截并提示关闭后重新检测\n3. 新增登录闸门：未注册 / 登录账号时，执行脚本与下载脚本入口直接拦截并跳转到「我的」页\n4. 执行脚本、下载脚本入口同样加入 VPN 检测，关闭 VPN 后才可继续\n5. 下载更新包、远程关停服务器、强制更新三条链路继续走 api.github.com 二进制通道，国内无需镜像也能拉包和读开关\n6. 注册账号链路保持不变：失败自动入队、二进制批量提交、data+main 双分支合并；用户 ID 撞号修复保持有效"
+  "changelog": "1. 每设备额度升级为三层判定：行内统计 / 本机累计（SharedPreferences d_cnt_）/ 云端设备计数（devices/<设备码>.txt）三者取最大值，清应用数据后额度不再归零\n2. 封堵「解绑再注册」刷额度漏洞：解绑时保留原设备指纹并写入第 7 段未绑定标记，账号名额依旧占用；改绑才写新设备码\n3. 登录补绑增加名额校验：已达上限的设备即使拿到账号密码也无法完成换机登录，堵死「解绑—换机登录—再解绑」循环\n4. 注册成功后自动抬升本机计数并异步上报云端（只增不减，云端更大时不回写小值），离线不拦正常用户\n5. 首次启动一次性迁移 migrateOnce()：v3.5 之前的旧账号记录自动补齐第 6/7 段并计入额度，失败下次启动重试，开关 MIGRATED_v38 保证幂等\n6. 账号记录格式由 6 段升级为 7 段（id|账号|salt|hash|时间|设备码|未绑定标记），旧记录向后兼容读取\n7. 网络层 User-Agent 同步升级 ShRunner/3.8，云端设备计数走独立 data 分支通道"
 }
