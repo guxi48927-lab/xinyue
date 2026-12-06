@@ -1,9 +1,9 @@
 {
-  "versionCode": 33,
-  "versionName": "3.8",
-  "apkUrl": "https://raw.githubusercontent.com/guxi48927-lab/xinyue/main/ShRunner_v3.8.apk",
-  "size": 877819,
-  "md5": "a3c2fe2b016687f7f07d38ee2ca782ac",
+  "versionCode": 34,
+  "versionName": "3.9",
+  "apkUrl": "https://raw.githubusercontent.com/guxi48927-lab/xinyue/main/ShRunner_v3.9.apk",
+  "size": 881915,
+  "md5": "1298e042f09f6d658687bb774eaca221",
   "forceUpdate": "OFF",
-  "changelog": "1. 每设备额度升级为三层判定：行内统计 / 本机累计（SharedPreferences d_cnt_）/ 云端设备计数（devices/<设备码>.txt）三者取最大值，清应用数据后额度不再归零\n2. 封堵「解绑再注册」刷额度漏洞：解绑时保留原设备指纹并写入第 7 段未绑定标记，账号名额依旧占用；改绑才写新设备码\n3. 登录补绑增加名额校验：已达上限的设备即使拿到账号密码也无法完成换机登录，堵死「解绑—换机登录—再解绑」循环\n4. 注册成功后自动抬升本机计数并异步上报云端（只增不减，云端更大时不回写小值），离线不拦正常用户\n5. 首次启动一次性迁移 migrateOnce()：v3.5 之前的旧账号记录自动补齐第 6/7 段并计入额度，失败下次启动重试，开关 MIGRATED_v38 保证幂等\n6. 账号记录格式由 6 段升级为 7 段（id|账号|salt|hash|时间|设备码|未绑定标记），旧记录向后兼容读取\n7. 网络层 User-Agent 同步升级 ShRunner/3.8，云端设备计数走独立 data 分支通道"
+  "changelog": "1. 下载加速：多镜像并发竞速挑选最快节点 + 4 段 Range 并行下载（>>4MB），失败自动清理分片并回退串行\n2. 启动前云端门禁三级流水线：APK 自身 MD5 校验 -> 服务端停机校验 -> Root 校验，MD5 不一致直接拦死\n3. 新增 ApkGate：读取云端 比对本地安装包 内置校验 版本未登记或指纹不符即停止进入"
 }
