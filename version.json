@@ -1,9 +1,9 @@
 {
-  "versionCode": 34,
-  "versionName": "3.9",
-  "apkUrl": "https://raw.githubusercontent.com/guxi48927-lab/xinyue/main/ShRunner_v3.9.apk",
+  "versionCode": 35,
+  "versionName": "4.0",
+  "apkUrl": "https://raw.githubusercontent.com/guxi48927-lab/xinyue/main/ShRunner_v4.0.apk",
   "size": 881915,
-  "md5": "1298e042f09f6d658687bb774eaca221",
+  "md5": "5e311e5825cdbc202d84bcb0a1fbbd5a",
   "forceUpdate": "OFF",
-  "changelog": "1. 下载加速：多镜像并发竞速挑选最快节点 + 4 段 Range 并行下载（>>4MB），失败自动清理分片并回退串行\n2. 启动前云端门禁三级流水线：APK 自身 MD5 校验 -> 服务端停机校验 -> Root 校验，MD5 不一致直接拦死\n3. 新增 ApkGate：读取云端 比对本地安装包 内置校验 版本未登记或指纹不符即停止进入"
+  "changelog": "1. 版本号全线统一至 v4.0：Manifest versionName=4.0 / versionCode=35，界面与网络层同步，彻底消除此前界面仍显示旧版本号的遗留问题\n2. 网络层 User-Agent 全局统一为 ShRunner/4.0（读、下载、写三条链路共 9 处全部对齐，浏览器/网关侧不再出现混杂版本标识）\n3. 下载与读取链路保持客户端直连 / 国内镜像竞速，不经任何中转节点，避免共享出口 IP 被限流导致下载失败\n4. 启动门禁三级流水线保持不变：APK 自身 MD5 校验 -> 服务端停机校验 -> Root 校验，指纹不符直接拦死\n5. 新增 ApkGate 版本指纹登记：云端 checksums.json 同时登记 3.9 与 4.0，老版本用户平滑过渡不被误拦"
 }
