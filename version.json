@@ -1,9 +1,9 @@
 {
-  "versionCode": 35,
-  "versionName": "4.0",
-  "apkUrl": "https://raw.githubusercontent.com/guxi48927-lab/xinyue/main/ShRunner_v4.0.apk",
-  "size": 2242472,
-  "md5": "5e311e5825cdbc202d84bcb0a1fbbd5a",
+  "versionCode": 38,
+  "versionName": "4.3",
+  "apkUrl": "https://raw.githubusercontent.com/guxi48927-lab/xinyue/main/ShRunner_v4.3.apk",
+  "size": 890107,
+  "md5": "75d256f0083f85abbe178a4c206796a7",
   "forceUpdate": "OFF",
-  "changelog": "1. 版本号全线统一至 v4.0：Manifest versionName=4.0 / versionCode=35，界面与网络层同步，彻底消除此前界面仍显示旧版本号的遗留问题\n2. 网络层 User-Agent 全局统一为 ShRunner/4.0（读、下载、写三条链路共 9 处全部对齐，浏览器/网关侧不再出现混杂版本标识）\n3. 下载与读取链路保持客户端直连 / 国内镜像竞速，不经任何中转节点，避免共享出口 IP 被限流导致下载失败\n4. 启动门禁三级流水线保持不变：APK 自身 MD5 校验 -> 服务端停机校验 -> Root 校验，指纹不符直接拦死\n5. 新增 ApkGate 版本指纹登记：云端 checksums.json 同时登记 3.9 与 4.0，老版本用户平滑过渡不被误拦"
+  "changelog": "1. 管理员口令改为云端动态下发：新增云端配置文件 Admini.json，App 在需要验证时实时拉取其中的 admi 字段作为当前口令，不再依赖写死的固定口令\n2. 口令入口前移：停机锁页（服务已停止页）新增「管理员口令」输入框与「管理员验证并进入」按钮，作者远程关停服务后本人仍可凭云端口令进入\n3. 口令校验异步化：验证走独立线程 + 主线程回调，校验期间按钮置灰并提示「校验中…」，避免重复提交与主线程卡顿\n4. 云端容错：Admini.json 解析兼容标准 JSON、宽松写法（admi: 密码 不带引号）与单行纯文本三种格式，并支持 admi/admin/password/pwd/key 五种键名\n5. 断网兜底：云端拉取失败时回落到内置口令摘要校验，保证离线环境下仍可进入\n6. 版本标识 BUILD_TAG 升级为 ShRunner_v4.3，界面版本号与网络层 User-Agent 同步升级为 4.3"
 }
