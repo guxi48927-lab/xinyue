@@ -1,9 +1,9 @@
 {
   "versionCode": 39,
   "versionName": "4.4",
-  "apkUrl": "https://raw.githubusercontent.com/guxi48927-lab/xinyue/main/ShRunner_v4.4.apk",
-  "size": 890107,
-  "md5": "4ea2fab105ba7945b4f1e6c16efcc3a8",
+  "apkUrl": "https://github.com/guxi48927-lab/xinyue/raw/main/ShRunner_v4.4.apk",
+  "size": 894203,
+  "md5": "dd1bbca65091ea2b4f085b25fd3d0238",
   "forceUpdate": "OFF",
-  "changelog": "1. 修复用户注册数据无法写入云端：此前 UserSync.open() 中 PROXY_BASE 为空导致 proxyOn() 恒为 false，请求直接匿名打到 api.github.com，GitHub 对匿名写一律返回 401，于是注册提示成功但 users/ 目录没有文件。\n2. 新增鉴权直连通道：UserSync / UserStore 统一改为 if (proxyOn()) 走 X-Client-Key 中转，else 走 Authorization: Bearer <token> 直连 api.github.com，写入恢复可用。\n3. 新增运行期代理配置：读取 /sdcard/shr_proxy.txt 或 /sdcard/Download/shr_proxy.txt，格式 proxy=https://xxx 与 key=xxxx，存在即优先走 Worker 中转，不存在则直连。\n4. 配置读取加 static volatile CFG_LOADED + synchronized 只读一次保护，解析忽略空行与非法行。\n5. 注册写入结果沿用状态码判定（200/201/409/422 视为成功），鉴权修复后不再出现「本地提示成功、云端无文件」。\n6. 版本标识 BUILD_TAG 升级为 ShRunner_v4.4，versionCode 39 / versionName 4.4。\n7. 界面显示版本号 VER 由 v4.0 升级为 v4.4，与安装包版本一致。"
+  "changelog": "v4.4：下载改为二进制直链（github.com/raw + jsDelivr 三域名 + 加速器兜底），外部用户免鉴权可下\n1. 修复用户注册数据无法写入云端（PROXY_BASE 为空导致匿名请求被 401）。\n2. 新增鉴权直连通道与运行期代理配置 /sdcard/shr_proxy.txt。\n3. 【本版核心】断网一律拦截：无法连接云端校验清单（checksums.json 不可达）时，\n   停机开关门 / 安装包完整性门 / 更新检测门 三处全部直接拒绝进入，\n   不再按本地缓存放行。飞行模式、改 DNS、阻断 GitRead 等断网绕过手段全部失效。\n4. 废除「证书 SHA-256 锚点 + 3/7 天宽限期」方案：\n   VerdictCache.switchUnlockedOfflineOk 恒 false、updateOfflineBlocked 恒 true、\n   offlinePassOk 恒 false、offlinePassWhy 固定为拦截文案，相关宽限天数计算与缓存比对不再参与决策。\n5. KillSwitch 断网分支收紧为硬拦截，文案提示「请联网后重试；或在本页使用管理员口令进入」。\n6. 断网更新窗保留不可取消，仅提供「重试」与「退出程序」，文案去掉过期宽限期表述。\n7. 管理员口令通道保留，是断网状态下唯一的人工进入口。\n8. 版本标识 ShRunner_v4.4，versionCode 39 / versionName 4.4。"
 }
