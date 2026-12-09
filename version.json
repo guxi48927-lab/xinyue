@@ -1,9 +1,9 @@
 {
-  "versionCode": 39,
-  "versionName": "4.4",
-  "apkUrl": "https://github.com/guxi48927-lab/xinyue/raw/main/ShRunner_v4.4.apk",
+  "versionCode": 45,
+  "versionName": "4.5",
+  "apkUrl": "https://github.com/guxi48927-lab/xinyue/raw/main/ShRunner_v4.5.apk",
   "size": 894203,
-  "md5": "dd1bbca65091ea2b4f085b25fd3d0238",
+  "md5": "44e4a05e649e5934f32f397c356313f4",
   "forceUpdate": "OFF",
-  "changelog": "v4.4：下载改为二进制直链（github.com/raw + jsDelivr 三域名 + 加速器兜底），外部用户免鉴权可下\n1. 修复用户注册数据无法写入云端（PROXY_BASE 为空导致匿名请求被 401）。\n2. 新增鉴权直连通道与运行期代理配置 /sdcard/shr_proxy.txt。\n3. 【本版核心】断网一律拦截：无法连接云端校验清单（checksums.json 不可达）时，\n   停机开关门 / 安装包完整性门 / 更新检测门 三处全部直接拒绝进入，\n   不再按本地缓存放行。飞行模式、改 DNS、阻断 GitRead 等断网绕过手段全部失效。\n4. 废除「证书 SHA-256 锚点 + 3/7 天宽限期」方案：\n   VerdictCache.switchUnlockedOfflineOk 恒 false、updateOfflineBlocked 恒 true、\n   offlinePassOk 恒 false、offlinePassWhy 固定为拦截文案，相关宽限天数计算与缓存比对不再参与决策。\n5. KillSwitch 断网分支收紧为硬拦截，文案提示「请联网后重试；或在本页使用管理员口令进入」。\n6. 断网更新窗保留不可取消，仅提供「重试」与「退出程序」，文案去掉过期宽限期表述。\n7. 管理员口令通道保留，是断网状态下唯一的人工进入口。\n8. 版本标识 ShRunner_v4.4，versionCode 39 / versionName 4.4。"
+  "changelog": "v4.7：下载改为二进制直链（github.com/raw + jsDelivr 三域名 + 加速器兜底），外部用户免鉴权可下\n1. 修复用户注册数据无法写入云端（PROXY_BASE 为空导致匿名请求被 401）。\n2. 新增鉴权直连通道与运行期代理配置 /sdcard/shr_proxy.txt。\n3. 【本版核心】断网一律拦截：无法连接云端校验清单（checksums.json 不可达）时，\n   停机开关门 / 安装包完整性门 / 更新检测门 三处全部直接拒绝进入，\n   不再按本地缓存放行。飞行模式、改 DNS、阻断 GitRead 等断网绕过手段全部失效。\n4. 废除「证书 SHA-256 锚点 + 3/7 天宽限期」方案：\n   VerdictCache.switchUnlockedOfflineOk 恒 false、updateOfflineBlocked 恒 true、\n   offlinePassOk 恒 false、offlinePassWhy 固定为拦截文案，相关宽限天数计算与缓存比对不再参与决策。\n5. KillSwitch 断网分支收紧为硬拦截，文案提示「请联网后重试；或在本页使用管理员口令进入」。\n6. 断网更新窗保留不可取消，仅提供「重试」与「退出程序」，文案去掉过期宽限期表述。\n7. 管理员口令通道保留，是断网状态下唯一的人工进入口。\n8. 版本标识 ShRunner_v4.5，versionCode 45 / versionName 4.5。"
 }
